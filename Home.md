@@ -20,7 +20,7 @@ Hike | "1" | captured using | highway | "path"
 MapMethod | "HDIG" | converted to | nps:map_method | "HDIG"
 MapSource | "Quickbird 2006" | converted to | source | "Quickbird 2006"
 Motorcycle | "2" | converted to | motorcycle | "no"
-NonMotoriz | "1" | converted to | highway | "path"
+NonMotoriz | "1" | captured using | highway | "path"
 OBJECTID | 52639 | deleted |
 PackOrSadd | "1" | converted to | horse | "yes"
 RegionCode | "PWR" | deleted | 
@@ -34,4 +34,4 @@ TrailSurfa | "Native Material" | deleted
 TrailType | "Standard/Terra Trail" | deleted |
 UnitCode | "PUHO" | converted to | nps:unit_code | "PUHO"
 UnitName | "PUHO" | deleted |
-VisAccess | deleted | 
+VisAccess | "Open" | deleted | 
